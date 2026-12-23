@@ -36,7 +36,7 @@ app.listen(PORT, ()=>{
     console.log(`db connecte port: ${PORT}`);
     
 })
-
+//index file
 /*
 http://localhost:8002/FukF3MLpX  // google.com
 http://localhost:8002/FcnrN3yxy // gmail.com
